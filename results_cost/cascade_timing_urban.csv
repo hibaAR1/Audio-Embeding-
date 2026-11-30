@@ -1,0 +1,2 @@
+dataset,fold,n_clips,tau,threads,crossgated_mean_ms,crossgated_median_ms,cascade_mean_ms,cascade_median_ms,ast_share,speedup_real,estimate_formula_ms,acc_cascade,acc_crossgated
+urban,1,100,0.910,4,2766.640,2715.490,1590.179,2624.202,0.510,1.740,1948.470,84.000,85.000

@@ -1,0 +1,2 @@
+dataset,fold,n_clips,tau,threads,crossgated_mean_ms,crossgated_median_ms,cascade_mean_ms,cascade_median_ms,ast_share,speedup_real,estimate_formula_ms,acc_cascade,acc_crossgated
+esc50,1,100,0.850,4,3116.675,3033.998,703.776,371.960,0.130,4.429,809.610,94.000,95.000
